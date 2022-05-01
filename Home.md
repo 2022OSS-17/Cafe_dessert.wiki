@@ -2,7 +2,7 @@
 
 ### 목차
 
-0. Home
+0.[Home](https://lynmp.com)
 
 1. 서비스
 
