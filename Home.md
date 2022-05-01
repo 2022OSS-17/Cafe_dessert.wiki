@@ -2,7 +2,7 @@
 
 ### 목차
 
-0.[Home](https://lynmp.com)
+**0. [Home](https://github.com/2022OSS-17/Cafe_dessert/wiki)**
 
 1. 서비스
 
