@@ -4,5 +4,6 @@
 
 **0. [Home](https://github.com/2022OSS-17/Cafe_dessert/wiki)**
 
-1. 서비스
+**1. 소개**  
+
 
