@@ -14,6 +14,10 @@
 * [협업 컨벤션](https://github.com/2022OSS-17/Cafe_dessert/wiki/2.-%ED%98%91%EC%97%85#%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 * [프로젝트 참여자](https://github.com/2022OSS-17/Cafe_dessert/wiki/2.-%ED%98%91%EC%97%85#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)  
 
+#### **3. 함수 설명**
+
+#### **4. 회고**
+
 #### **Who Are We**
 1. 권채은 (codms0201)
 2. 김도경 (Blackcode2)
