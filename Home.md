@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/103431850/168585015-8e4af312-4630-46b9-9022-ded75db4e230.png)
+
 카페 디저트 자판기
 
 ### 목차
